@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Escáner de Tickets</string>
+
+    <string name="title_new_expense">Nuevo gasto</string>
+    <string name="title_edit_expense">Editar gasto</string>
+    <string name="scan_ticket">Escanear ticket</string>
+    <string name="this_month">Este mes</string>
+    <string name="add_manually">Agregar manualmente</string>
+    <string name="empty_state">Aún no hay tickets. Toca Escanear ticket para agregar el primero. Todo se queda en este teléfono.</string>
+    <string name="tax_amount">IVA %1$s</string>
+
+    <string name="form_hint">Revisa lo que se leyó del ticket y corrige lo que esté mal.</string>
+    <string name="label_store">Tienda</string>
+    <string name="label_date">Fecha (AAAA-MM-DD)</string>
+    <string name="label_total">Total (MXN)</string>
+    <string name="label_tax">IVA (opcional)</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete">Eliminar</string>
+    <string name="recognized_text">Texto reconocido</string>
+
+    <string name="msg_no_text">No se encontró texto. Intenta de nuevo con mejor luz.</string>
+    <string name="msg_could_not_read">No se pudo leer esa imagen.</string>
+    <string name="msg_scanner_unavailable">El escáner no está disponible en este dispositivo.</string>
+    <string name="msg_enter_store">Escribe el nombre de la tienda.</string>
+    <string name="msg_invalid_total">Escribe un total válido, como 123.45.</string>
+    <string name="msg_invalid_tax">Escribe un monto de IVA válido o déjalo vacío.</string>
+    <string name="msg_invalid_date">Escribe la fecha como AAAA-MM-DD.</string>
+</resources>

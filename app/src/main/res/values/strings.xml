@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Ticket Scanner</string>
+
+    <string name="title_new_expense">New expense</string>
+    <string name="title_edit_expense">Edit expense</string>
+    <string name="scan_ticket">Scan ticket</string>
+    <string name="this_month">This month</string>
+    <string name="add_manually">Add manually</string>
+    <string name="empty_state">No tickets yet. Tap Scan ticket to add your first one. Everything stays on this phone.</string>
+    <string name="tax_amount">IVA %1$s</string>
+
+    <string name="form_hint">Check what was read from the ticket and fix anything that is wrong.</string>
+    <string name="label_store">Store</string>
+    <string name="label_date">Date (YYYY-MM-DD)</string>
+    <string name="label_total">Total (MXN)</string>
+    <string name="label_tax">IVA (optional)</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="recognized_text">Recognized text</string>
+
+    <string name="msg_no_text">No text found. Try again with better light.</string>
+    <string name="msg_could_not_read">Couldn\'t read that image.</string>
+    <string name="msg_scanner_unavailable">The scanner isn\'t available on this device.</string>
+    <string name="msg_enter_store">Enter the store name.</string>
+    <string name="msg_invalid_total">Enter a valid total, like 123.45.</string>
+    <string name="msg_invalid_tax">Enter a valid IVA amount or leave it empty.</string>
+    <string name="msg_invalid_date">Enter the date as YYYY-MM-DD.</string>
+</resources>
